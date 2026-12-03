@@ -1,0 +1,22 @@
+# ASSIO P4 - ejemplo para /etc/cron.d/aurora6-p4 (cron de sistema).
+# NO pegar estas líneas con el campo root en crontab -e de un usuario.
+# Preparar /var/log/aurora6 y /opt/aurora6/tools con propietario root.
+# Scripts: root:root, modo 0755, sin escritura para grupo/otros.
+# Directorios: root:root; tools 0755 y logs 0750.
+# Este archivo: root:root, modo 0644; el nombre aurora6-p4 no lleva extensión.
+# Descomentar SOLO la línea del rol que se vaya a probar; las tres están inactivas.
+# Verificar primero la ejecución manual del script con los permisos elegidos.
+SHELL=/bin/bash
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+MAILTO=""
+
+# Minuto hora día_mes mes día_semana usuario comando
+# * * * * * root /opt/aurora6/tools/status_cpu.sh >> /var/log/aurora6/cron_cpu.error.log 2>&1
+# * * * * * root /opt/aurora6/tools/status_red.sh >> /var/log/aurora6/cron_red.error.log 2>&1
+# * * * * * root /opt/aurora6/tools/status_disco.sh >> /var/log/aurora6/cron_disco.error.log 2>&1
+
+# Opcional: añadir la interfaz a status_red.sh (consulta ip -br link).
+# Opcional: añadir / a status_disco.sh para registrar solo el sistema raíz.
+# Esperar al menos tres cambios de minuto y comprobar las marcas de tiempo reales.
+# Desactivar al terminar: comentar las líneas activas o retirar solo este archivo.
+# Conservar las evidencias y los logs; no es necesario borrarlos para parar cron.
