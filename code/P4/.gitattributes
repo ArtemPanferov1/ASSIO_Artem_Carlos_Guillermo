@@ -1,0 +1,2 @@
+*.sh text eol=lf
+Profesor/scripts_originales/*.txt text eol=lf
