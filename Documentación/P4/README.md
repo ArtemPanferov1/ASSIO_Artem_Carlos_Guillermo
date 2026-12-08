@@ -1,7 +1,22 @@
-# P4 — Memoria en borrador
+# P4 · Memoria consolidada
 
-Proyecto AURORA Aerospace — AURORA-6. Guillermo García González cubre CPU y RAM y Carlos Alberto Chaparro cubre red. Se propone cubrir disco entre ambos, pendiente de confirmación docente.
+Guillermo García González documenta CPU, RAM y disco. Carlos Alberto Chaparro documenta red. La memoria conserva las ocho tablas de la plantilla oficial y referencia los extractos por integrante. El disco se cubrió en la VM de Guillermo y queda pendiente confirmar ese reparto con el docente.
 
-La carpeta Memoria contiene el Word editable y su PDF de consulta. Los dos reflejan el estado provisional de la práctica. Las validaciones cruzadas y la parte individual de Carlos siguen abiertas.
+- [Memoria editable](Memoria/88020_P4_GGG_CAC_BORRADOR.docx)
+- [Memoria en PDF](Memoria/88020_P4_GGG_CAC_BORRADOR.pdf)
+- [Extractos de Guillermo](Evidencias/Guillermo/)
+- [Capturas de Carlos](Evidencias/Carlos/)
+
+## Evidencias de Carlos
+
+| Referencia | Contenido | Informe aportado |
+| --- | --- | --- |
+| C01 | Línea base de `server-carlos` | pp. 4–6 |
+| C02 | Generador ICMP, sondeo, contadores y segunda sesión SSH | pp. 7–9 |
+| C03 | Marcas del journal del generador y de SSH | p. 9 |
+| C04 | Entradas automáticas de red y tarea comentada | pp. 10–12 |
+| C05 | APT y medidas de almacenamiento antes y después | pp. 12–13 |
+
+Las imágenes de Carlos son extractos de sus capturas. La memoria distingue el resumen de 30 paquetes del generador del sondeo de 10 paquetes. Quedan pendientes el RTT de referencia y posterior con un destino autorizado, identificar a la persona que observó la red y acreditar las observaciones cruzadas de CPU y disco.
 
 Seguimiento en el issue #10. El código se revisa en el PR #11.
