@@ -17,9 +17,10 @@ Guillermo García González documenta CPU, RAM y disco. Carlos Alberto Chaparro 
 | C04 | Entradas automáticas de red y tarea comentada | pp. 10–12 |
 | C05 | APT y medidas de almacenamiento antes y después | pp. 12–13 |
 
-Las imágenes de Carlos son extractos de sus capturas. La memoria distingue el resumen de 30 paquetes del generador del sondeo de 10 paquetes. El 13 de diciembre se completó el sondeo de red en tres fases desde la sesión SSH de Guillermo. Queda pendiente la observación cruzada de disco y la confirmación docente de su reparto.
+Las imágenes de Carlos son extractos de sus capturas. La memoria distingue el resumen de 30 paquetes del generador del sondeo de 10 paquetes. El 13 de diciembre se completó el sondeo de red en tres fases desde la sesión SSH de Guillermo. También se completó la observación cruzada de disco. Queda la consulta al docente sobre el reparto de ese escenario para un equipo de dos personas.
 
 Seguimiento en el issue #10. El código se revisa en el PR #11.
 
 - [Validación cruzada de CPU de Carlos y registro de Guillermo](Evidencias/Validacion_CPU/) · C06 y G19.
 - [Validación cruzada de red y capturas de las tres fases](Evidencias/Validacion_Red/) · C07, C08 y G20.
+- [Validación cruzada de disco y limpieza](Evidencias/Validacion_Disco/) · C09 y G21.

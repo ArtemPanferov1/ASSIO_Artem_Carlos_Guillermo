@@ -1,0 +1,59 @@
+=== ANTES ===
+2026-12-13T18:32:30+00:00
+guillermo
+server-asio-01
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/sda2 ext4   rw,relatime
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        18G  2.9G   14G  18% /
+Filesystem       1B-blocks       Used   Available Use% Mounted on
+/dev/sda2      18843648000 3067023360 14793482240  18% /
+2026-12-13T18:35:08+00:00 server-asio-01 aurora6-p4-observer[3960]: CARLOS_DISCO_LISTO
+2026-12-13T18:35:09+00:00
+DISCO_COMENZADO PID=3967
+=== DURANTE ===
+2026-12-13T18:35:25+00:00
+guillermo
+server-asio-01
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/sda2 ext4   rw,relatime
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        18G  3.3G   14G  20% /
+Filesystem       1B-blocks       Used   Available Use% Mounted on
+/dev/sda2      18843648000 3515662336 14344843264  20% /
+    PID ELAPSED COMMAND
+   3967      16 python3 - 128 45 /tmp
+47M	/tmp/aurora6-disco-o4jcl618
+/tmp/aurora6-disco-o4jcl618/datos.bin 48234496 bytes
+/tmp/aurora6-disco-o4jcl618/LEEME.txt 337 bytes
+=== SALIDA REAL DEL GENERADOR ===
+[2026-12-13T18:35:09+00:00] DISCO inicio PID=3967 ruta=/tmp/aurora6-disco-o4jcl618/datos.bin MiB=128 segundos=45 fs=ext4
+Ruta para du/df: /tmp/aurora6-disco-o4jcl618
+[2026-12-13T18:35:54+00:00] DISCO fin PID=3967 ruta=/tmp/aurora6-disco-o4jcl618/datos.bin bytes=134217728 segundos_reales=45.00 resultado=0
+Se conservan los archivos. Recoge df y du ANTES de borrarlos.
+Limpieza exacta de esta ejecución:
+rm -f -- /tmp/aurora6-disco-o4jcl618/datos.bin /tmp/aurora6-disco-o4jcl618/LEEME.txt && rmdir -- /tmp/aurora6-disco-o4jcl618
+=== DESPUES, CON EL TEMPORAL ===
+2026-12-13T18:35:54+00:00
+guillermo
+server-asio-01
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/sda2 ext4   rw,relatime
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        18G  3.4G   14G  21% /
+Filesystem       1B-blocks       Used   Available Use% Mounted on
+/dev/sda2      18843648000 3601645568 14258860032  21% /
+129M	/tmp/aurora6-disco-o4jcl618
+/tmp/aurora6-disco-o4jcl618/datos.bin 134217728 bytes
+/tmp/aurora6-disco-o4jcl618/LEEME.txt 337 bytes
+2026-12-13T18:35:55+00:00 server-asio-01 aurora6-p4-observer[4080]: CARLOS_DISCO_DESPUES
+=== TRAS LA LIMPIEZA ===
+2026-12-13T18:35:56+00:00
+guillermo
+server-asio-01
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/sda2 ext4   rw,relatime
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        18G  3.3G   14G  20% /
+Filesystem       1B-blocks       Used   Available Use% Mounted on
+/dev/sda2      18843648000 3467423744 14393081856  20% /
