@@ -1,0 +1,166 @@
+Ruta: [VM-Guillermo] dev tailscale0 table 52 src [VM-Carlos] uid 1002
+    cache
+
+=== ANTES ===
+2026-12-13T18:25:09+00:00
+usuario_b
+server-carlos
+SSH_CONNECTION=[VM-Guillermo] 52668 [VM-Carlos] 22
+=== PING SONDEO (10 paquetes) ===
+PING [VM-Guillermo] ([VM-Guillermo]) 56(84) bytes of data.
+64 bytes from [VM-Guillermo]: icmp_seq=1 ttl=64 time=12.8 ms
+64 bytes from [VM-Guillermo]: icmp_seq=2 ttl=64 time=13.1 ms
+64 bytes from [VM-Guillermo]: icmp_seq=3 ttl=64 time=13.2 ms
+64 bytes from [VM-Guillermo]: icmp_seq=4 ttl=64 time=23.2 ms
+64 bytes from [VM-Guillermo]: icmp_seq=5 ttl=64 time=69.4 ms
+64 bytes from [VM-Guillermo]: icmp_seq=6 ttl=64 time=12.3 ms
+64 bytes from [VM-Guillermo]: icmp_seq=7 ttl=64 time=12.5 ms
+64 bytes from [VM-Guillermo]: icmp_seq=8 ttl=64 time=11.6 ms
+64 bytes from [VM-Guillermo]: icmp_seq=9 ttl=64 time=13.3 ms
+64 bytes from [VM-Guillermo]: icmp_seq=10 ttl=64 time=11.4 ms
+
+--- [VM-Guillermo] ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9024ms
+rtt min/avg/max/mdev = 11.371/19.257/69.351/17.007 ms
+CODIGO_PING=0
+=== CONTADORES DE INTERFAZ ===
+2026-12-13T18:25:18+00:00
+3: tailscale0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1280 qdisc mq state UNKNOWN mode DEFAULT group default qlen 500
+    link/none
+    RX:  bytes packets errors dropped  missed   mcast
+        156614    1198      0       0       0       0
+    TX:  bytes packets errors dropped carrier collsns
+        133328    1405      0       0       0       0
+=== SOCKETS TCP/UDP ===
+Netid State  Recv-Q Send-Q                         Local Address:Port     Peer Address:Port
+udp   UNCONN 0      0                                 [IPv4]:53            [IPv4]:*
+udp   UNCONN 0      0                              [IPv4]%lo:53            [IPv4]:*
+udp   UNCONN 0      0                           [IPv4]%enp0s3:68            [IPv4]:*
+udp   UNCONN 0      0                                  [IPv4]:323           [IPv4]:*
+udp   UNCONN 0      0                                    [IPv4]:41641         [IPv4]:*
+udp   UNCONN 0      0                                    [IPv4]:41641         [IPv4]:*
+udp   UNCONN 0      0                                      [IPv6]:323              [IPv6]:*
+udp   UNCONN 0      0                                       [IPv6]:41641            [IPv6]:*
+udp   UNCONN 0      0                                       [IPv6]:41641            [IPv6]:*
+tcp   LISTEN 0      4096                           [IPv4]%lo:53            [IPv4]:*
+tcp   LISTEN 0      4096                                 [IPv4]:22            [IPv4]:*
+tcp   LISTEN 0      4096                 [VM-Carlos]%tailscale0:46053         [IPv4]:*
+tcp   LISTEN 0      4096                              [IPv4]:53            [IPv4]:*
+tcp   ESTAB  0      0                                  [IPv4]:55566 [IPv4]:443
+tcp   ESTAB  0      0                               [VM-Carlos]:22       [VM-Guillermo]:52668
+tcp   ESTAB  0      0                                  [IPv4]:51130    [IPv4]:443
+tcp   ESTAB  0      0                                  [IPv4]:22           [IPv4]:49611
+tcp   ESTAB  0      0                                  [IPv4]:46346   [IPv4]:443
+tcp   LISTEN 0      4096                                    [IPv6]:22               [IPv6]:*
+tcp   LISTEN 0      4096   [IPv6]%tailscale0:40429            [IPv6]:*
+REFERENCIA_TOMADA_ESPERANDO_GENERADOR
+PID_GENERADOR=21987
+    PID ELAPSED COMMAND
+  21987       0 bash /opt/aurora6/tools/generar_trafico_red.sh [VM-Guillermo] 60 1
+
+=== DURANTE ===
+2026-12-13T18:26:05+00:00
+usuario_b
+server-carlos
+SSH_CONNECTION=[VM-Guillermo] 52668 [VM-Carlos] 22
+=== PING SONDEO (10 paquetes) ===
+PING [VM-Guillermo] ([VM-Guillermo]) 56(84) bytes of data.
+64 bytes from [VM-Guillermo]: icmp_seq=1 ttl=64 time=11.5 ms
+64 bytes from [VM-Guillermo]: icmp_seq=2 ttl=64 time=12.9 ms
+64 bytes from [VM-Guillermo]: icmp_seq=3 ttl=64 time=10.4 ms
+64 bytes from [VM-Guillermo]: icmp_seq=4 ttl=64 time=11.9 ms
+64 bytes from [VM-Guillermo]: icmp_seq=5 ttl=64 time=11.0 ms
+64 bytes from [VM-Guillermo]: icmp_seq=6 ttl=64 time=52.7 ms
+64 bytes from [VM-Guillermo]: icmp_seq=7 ttl=64 time=99.0 ms
+64 bytes from [VM-Guillermo]: icmp_seq=8 ttl=64 time=13.4 ms
+64 bytes from [VM-Guillermo]: icmp_seq=9 ttl=64 time=13.3 ms
+64 bytes from [VM-Guillermo]: icmp_seq=10 ttl=64 time=13.9 ms
+
+--- [VM-Guillermo] ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9021ms
+rtt min/avg/max/mdev = 10.352/24.999/98.992/27.474 ms
+CODIGO_PING=0
+=== CONTADORES DE INTERFAZ ===
+2026-12-13T18:26:14+00:00
+3: tailscale0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1280 qdisc mq state UNKNOWN mode DEFAULT group default qlen 500
+    link/none
+    RX:  bytes packets errors dropped  missed   mcast
+        159490    1241      0       0       0       0
+    TX:  bytes packets errors dropped carrier collsns
+        140704    1449      0       0       0       0
+=== SOCKETS TCP/UDP ===
+Netid State  Recv-Q Send-Q                         Local Address:Port     Peer Address:Port
+udp   UNCONN 0      0                                 [IPv4]:53            [IPv4]:*
+udp   UNCONN 0      0                              [IPv4]%lo:53            [IPv4]:*
+udp   UNCONN 0      0                           [IPv4]%enp0s3:68            [IPv4]:*
+udp   UNCONN 0      0                                  [IPv4]:323           [IPv4]:*
+udp   UNCONN 0      0                                    [IPv4]:41641         [IPv4]:*
+udp   UNCONN 0      0                                    [IPv4]:41641         [IPv4]:*
+udp   UNCONN 0      0                                      [IPv6]:323              [IPv6]:*
+udp   UNCONN 0      0                                       [IPv6]:41641            [IPv6]:*
+udp   UNCONN 0      0                                       [IPv6]:41641            [IPv6]:*
+tcp   LISTEN 0      4096                           [IPv4]%lo:53            [IPv4]:*
+tcp   LISTEN 0      4096                                 [IPv4]:22            [IPv4]:*
+tcp   LISTEN 0      4096                 [VM-Carlos]%tailscale0:46053         [IPv4]:*
+tcp   LISTEN 0      4096                              [IPv4]:53            [IPv4]:*
+tcp   ESTAB  0      0                                  [IPv4]:55566 [IPv4]:443
+tcp   ESTAB  0      540                             [VM-Carlos]:22       [VM-Guillermo]:52668
+tcp   ESTAB  0      0                                  [IPv4]:51130    [IPv4]:443
+tcp   ESTAB  0      0                                  [IPv4]:22           [IPv4]:49611
+tcp   ESTAB  0      0                                  [IPv4]:46346   [IPv4]:443
+tcp   LISTEN 0      4096                                    [IPv6]:22               [IPv6]:*
+tcp   LISTEN 0      4096   [IPv6]%tailscale0:40429            [IPv6]:*
+
+=== DESPUES ===
+2026-12-13T18:27:04+00:00
+usuario_b
+server-carlos
+SSH_CONNECTION=[VM-Guillermo] 52668 [VM-Carlos] 22
+=== PING SONDEO (10 paquetes) ===
+PING [VM-Guillermo] ([VM-Guillermo]) 56(84) bytes of data.
+64 bytes from [VM-Guillermo]: icmp_seq=1 ttl=64 time=9.81 ms
+64 bytes from [VM-Guillermo]: icmp_seq=2 ttl=64 time=12.8 ms
+64 bytes from [VM-Guillermo]: icmp_seq=3 ttl=64 time=12.0 ms
+64 bytes from [VM-Guillermo]: icmp_seq=4 ttl=64 time=12.4 ms
+64 bytes from [VM-Guillermo]: icmp_seq=5 ttl=64 time=14.1 ms
+64 bytes from [VM-Guillermo]: icmp_seq=6 ttl=64 time=11.1 ms
+64 bytes from [VM-Guillermo]: icmp_seq=7 ttl=64 time=17.5 ms
+64 bytes from [VM-Guillermo]: icmp_seq=8 ttl=64 time=63.8 ms
+64 bytes from [VM-Guillermo]: icmp_seq=9 ttl=64 time=104 ms
+64 bytes from [VM-Guillermo]: icmp_seq=10 ttl=64 time=15.5 ms
+
+--- [VM-Guillermo] ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9026ms
+rtt min/avg/max/mdev = 9.806/27.248/103.501/29.629 ms
+CODIGO_PING=0
+=== CONTADORES DE INTERFAZ ===
+2026-12-13T18:27:13+00:00
+3: tailscale0: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1280 qdisc mq state UNKNOWN mode DEFAULT group default qlen 500
+    link/none
+    RX:  bytes packets errors dropped  missed   mcast
+        165570    1321      0       0       0       0
+    TX:  bytes packets errors dropped carrier collsns
+        150968    1530      0       0       0       0
+=== SOCKETS TCP/UDP ===
+Netid State  Recv-Q Send-Q                         Local Address:Port     Peer Address:Port
+udp   UNCONN 0      0                                 [IPv4]:53            [IPv4]:*
+udp   UNCONN 0      0                              [IPv4]%lo:53            [IPv4]:*
+udp   UNCONN 0      0                           [IPv4]%enp0s3:68            [IPv4]:*
+udp   UNCONN 0      0                                  [IPv4]:323           [IPv4]:*
+udp   UNCONN 0      0                                    [IPv4]:41641         [IPv4]:*
+udp   UNCONN 0      0                                    [IPv4]:41641         [IPv4]:*
+udp   UNCONN 0      0                                      [IPv6]:323              [IPv6]:*
+udp   UNCONN 0      0                                       [IPv6]:41641            [IPv6]:*
+udp   UNCONN 0      0                                       [IPv6]:41641            [IPv6]:*
+tcp   LISTEN 0      4096                           [IPv4]%lo:53            [IPv4]:*
+tcp   LISTEN 0      4096                                 [IPv4]:22            [IPv4]:*
+tcp   LISTEN 0      4096                 [VM-Carlos]%tailscale0:46053         [IPv4]:*
+tcp   LISTEN 0      4096                              [IPv4]:53            [IPv4]:*
+tcp   ESTAB  0      0                                  [IPv4]:55566 [IPv4]:443
+tcp   ESTAB  0      540                             [VM-Carlos]:22       [VM-Guillermo]:52668
+tcp   ESTAB  0      0                                  [IPv4]:51130    [IPv4]:443
+tcp   ESTAB  0      0                                  [IPv4]:22           [IPv4]:49611
+tcp   ESTAB  0      0                                  [IPv4]:46346   [IPv4]:443
+tcp   LISTEN 0      4096                                    [IPv6]:22               [IPv6]:*
+tcp   LISTEN 0      4096   [IPv6]%tailscale0:40429            [IPv6]:*
+MEDICION_RED_FINALIZADA
