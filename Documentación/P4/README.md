@@ -2,8 +2,8 @@
 
 Guillermo García González documenta CPU, RAM y disco. Carlos Alberto Chaparro documenta red. La memoria conserva las ocho tablas de la plantilla oficial y referencia los extractos por integrante. El disco se cubrió en la VM de Guillermo y queda pendiente confirmar ese reparto con el docente.
 
-- [Memoria editable](Memoria/88020_P4_GGG_CAC_BORRADOR.docx)
-- [Memoria en PDF](Memoria/88020_P4_GGG_CAC_BORRADOR.pdf)
+- [Memoria editable](Memoria/88020_P4_GGG_CAC.docx)
+- [Memoria en PDF](Memoria/88020_P4_GGG_CAC.pdf)
 - [Extractos de Guillermo](Evidencias/Guillermo/)
 - [Capturas de Carlos](Evidencias/Carlos/)
 
