@@ -17,6 +17,8 @@ Guillermo García González documenta CPU, RAM y disco. Carlos Alberto Chaparro 
 | C04 | Entradas automáticas de red y tarea comentada | pp. 10–12 |
 | C05 | APT y medidas de almacenamiento antes y después | pp. 12–13 |
 
-Las imágenes de Carlos son extractos de sus capturas. La memoria distingue el resumen de 30 paquetes del generador del sondeo de 10 paquetes. Quedan pendientes el RTT de referencia y posterior con un destino autorizado, identificar a la persona que observó la red y acreditar las observaciones cruzadas de CPU y disco.
+Las imágenes de Carlos son extractos de sus capturas. La memoria distingue el resumen de 30 paquetes del generador del sondeo de 10 paquetes. Quedan pendientes el RTT de referencia y posterior con un destino autorizado, identificar a la persona que observó la red y acreditar la observación cruzada de disco.
 
 Seguimiento en el issue #10. El código se revisa en el PR #11.
+
+- [Validación cruzada de CPU de Carlos y registro de Guillermo](Evidencias/Validacion_CPU/) · C06 y G19.
